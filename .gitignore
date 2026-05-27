@@ -1,0 +1,14 @@
+node_modules
+bin
+obj
+dist
+build
+.env
+.env.*
+*.user
+*.suo
+.vscode
+.idea
+coverage
+TestResults
+artifacts

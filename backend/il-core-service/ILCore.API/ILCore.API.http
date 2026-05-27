@@ -1,0 +1,6 @@
+@ILCore.API_HostAddress = http://localhost:5096
+
+GET {{ILCore.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

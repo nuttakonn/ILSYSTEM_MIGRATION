@@ -1,0 +1,42 @@
+<Solution>
+  <Folder Name="/building-blocks/">
+    <Project Path="building-blocks/BuildingBlocks.csproj" />
+  </Folder>
+  <Folder Name="/gateway-api/">
+    <Project Path="gateway-api/Gateway.API.csproj" />
+  </Folder>
+  <Folder Name="/identity-service/">
+    <Project Path="identity-service/Identity.API.csproj" />
+  </Folder>
+  <Folder Name="/il-core-service/">
+    <Project Path="il-core-service/ILCore.API/ILCore.API.csproj" />
+    <Project Path="il-core-service/ILCore.Application/ILCore.Application.csproj" />
+    <Project Path="il-core-service/ILCore.Domain/ILCore.Domain.csproj" />
+    <Project Path="il-core-service/ILCore.Infrastructure/ILCore.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/master-data-service/">
+    <Project Path="master-data-service/MasterData.API.csproj" />
+  </Folder>
+  <Folder Name="/notification-service/">
+    <Project Path="notification-service/Notification.API.csproj" />
+  </Folder>
+  <Folder Name="/reporting-service/">
+    <Project Path="reporting-service/Reporting.API.csproj" />
+  </Folder>
+  <Folder Name="/shared-kernel/">
+    <Project Path="shared-kernel/SharedKernel.csproj" />
+  </Folder>
+  <Folder Name="/shared/" />
+  <Folder Name="/shared/common/">
+    <Project Path="shared/common/Shared.Common.csproj" />
+  </Folder>
+  <Folder Name="/shared/contracts/">
+    <Project Path="shared/contracts/Shared.Contracts.csproj" />
+  </Folder>
+  <Folder Name="/user-service/">
+    <Project Path="user-service/User.API.csproj" />
+  </Folder>
+  <Folder Name="/workflow-service/">
+    <Project Path="workflow-service/Workflow.API.csproj" />
+  </Folder>
+</Solution>
